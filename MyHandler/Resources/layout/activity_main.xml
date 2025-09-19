@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+	<TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Handler Timer"
+        android:textSize="30sp"
+        android:textColor="@android:color/holo_blue_dark"
+        android:gravity="center"
+        android:layout_marginTop="10dp" />
+
+	<LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+		<TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Set the time:"
+            android:textSize="30sp"
+            android:textColor="@android:color/holo_blue_dark"
+            android:gravity="center"
+            android:layout_marginLeft="20dp" />
+
+		<EditText
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:hint="sec"
+            android:layout_marginLeft="10dp"
+            android:id="@+id/etTime" />
+
+	</LinearLayout>
+
+	<Button
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Start"
+        android:layout_gravity="center"
+        android:textSize="30sp"
+        android:layout_marginTop="20dp"
+        android:id="@+id/btnStart" />
+	<Button
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="StartAsync"
+        android:layout_gravity="center"
+        android:textSize="20sp"
+        android:layout_marginTop="5dp"
+        android:id="@+id/btnAsync" />
+
+	<TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textSize="150sp"
+        android:textColor="@android:color/holo_red_dark"
+        android:gravity="center"
+        android:layout_marginBottom="100dp"
+        android:id="@+id/etTimeShow" />
+	<TextView
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+android:text="Targil"
+android:layout_margin="20dp"
+android:id="@+id/tvFetch"
+android:textSize="20dp"
+android:textColor="@android:color/holo_green_dark"
+     />
+
+</LinearLayout>
